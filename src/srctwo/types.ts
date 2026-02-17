@@ -4,3 +4,5 @@ export interface IMovie {
   isWatched: boolean;
   likes: number;
 }
+
+// pashalko
